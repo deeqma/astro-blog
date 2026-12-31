@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BlogList from '../components/BlogList.astro';
+import { getBlogs } from '../lib/blog';
+
+const posts = await getBlogs();
+---
+
+<BaseLayout title="Deeq Blogs">
+  <h1>Blogs</h1>
+  <BlogList posts={posts} />
+</BaseLayout>

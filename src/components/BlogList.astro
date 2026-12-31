@@ -1,0 +1,29 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { blogUrl, formatDate } from '../lib/blog';
+
+interface Props {
+  posts: CollectionEntry<'blogs'>[];
+}
+
+const { posts } = Astro.props;
+---
+
+{posts.length === 0 ? (
+  <p>No blogs yet.</p>
+) : (
+  <ul class="blog-list">
+    {posts.map(({ id, data }) => (
+      <li>
+        <a href={blogUrl(id)}>
+          <div class="blog-list-meta">
+            <time datetime={data.date.toISOString()}>{formatDate(data.date)}</time>
+            {data.category && <span>{data.category}</span>}
+          </div>
+          <h2>{data.title}</h2>
+          <p>{data.description}</p>
+        </a>
+      </li>
+    ))}
+  </ul>
+)}
