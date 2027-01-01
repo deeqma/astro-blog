@@ -1,6 +1,6 @@
 ---
 title: "Why I'm not surprised by the Claude Desktop incident"
-description: "My thoughts on AI companies, privacy and user data."
+description: "under dev"
 author: "Deeq Ali"
 date: "2026-12-31"
 category: "Opinion"
@@ -62,3 +62,6 @@ inorder to push more advertisment crap in your face.
 
 if we talk about wieght lost  , image if it shares info you looking for about weight lost, is it going to show you ads ozempic or weight watch or is it going to show you something else, you have these corperation that is selling pills or what ever they sell, to people who losing weight to profiet and you have nobody selling you anything to get you healthy, if you start asking muse questions that shoows your intrest in losing more weight, are you going to be hammered with these typ of ads.
 we know mark doesnt give a fuck, all these corp care about are money
+
+
+under development, unedited
