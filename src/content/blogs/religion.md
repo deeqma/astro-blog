@@ -6,9 +6,9 @@ date: "2027-01-01"
 category: "Religion"
 ---
 
-#### Lets go way back in time
+#### Universe
 
-when the universe was incredibly hot and dense, filled with energy in the form of photons and matter in the form of particles. In fact, there were both matter and antimatter particles.
+Lets go way back in time when the universe was incredibly hot and dense, filled with energy in the form of photons and matter in the form of particles. In fact, there were both matter and antimatter particles.
 When photons interact with sufficient energy, they can produce pairs of particles according to Einstein's equation,
 
 ```E = mc²```
