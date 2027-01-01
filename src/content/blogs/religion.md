@@ -19,7 +19,7 @@ This process can also happen in reverse,
 
 When photons interact with sufficient energy, they can produce pairs of particles according to Einstein's equation,
 
-```E = mc²```
+> ```E = mc²```
 
 E for energy, m for mass and c for the speed of light.
 
@@ -76,7 +76,7 @@ Quarks came together to form protons and neutrons. Within the first few minutes,
 Tiny differences in the density of the early universe grew over time through gravity, eventually forming stars, galaxies and the larger structures we see today. [Source](https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-big-bang/)
 
 We have a good understanding of how the universe developed from its early hot and dense state into the universe we live in today.
-But understanding how the universe developed is not the same as understanding how it came into existence in the first place.
+> But understanding how the universe developed is not the same as understanding how it came into existence in the first place.
 
 
 #### How did stars and galaxies form?
@@ -110,7 +110,8 @@ Within this disk, tiny particles of dust collide and stick together, forming lar
 
 Over millions of years, some of these objects grow large enough to become planets.
 This is how our own solar system formed roughly 4.6 billion years ago, from material left behind by previous generations of stars.
-The Earth itself is made from the remains of stars that existed long before our Sun was born. [Source](https://astrobiology.nasa.gov/nai/articles/2016/3/7/lifes-building-blocks-form-in-replicated-deep-sea-vents/)
+> The Earth itself is made from the remains of stars that existed long before our Sun was born.
+[Source](https://astrobiology.nasa.gov/nai/articles/2016/3/7/lifes-building-blocks-form-in-replicated-deep-sea-vents/)
 
 <hr>
 
@@ -131,8 +132,8 @@ The hydrogen in our bodies originated in the early universe. The carbon in our c
 If we go far enough back in time, the matter that makes up our bodies was once scattered throughout space.
 It became part of stars, was released back into space, became part of planets, and eventually became part of living organisms.
 
-Life is not something separate from the universe, but something that developed within it, from the very same matter and under the very same laws of physics.
-We are not just living in the universe, we are made from the same matter that has been part of its history for billions of years.
+> Life is not something separate from the universe, but something that developed within it, from the very same matter and under the very same laws of physics.
+>We are not just living in the universe, we are made from the same matter that has been part of its history for billions of years.
 [Source](https://science.nasa.gov/image-article/apod-2023-january-8-where-your-elements-came-from/)
 
 
@@ -202,7 +203,7 @@ In fact, humans share genetic information with all known forms of cellular life,
 Evolution is also something we can observe happening today, particularly in organisms that reproduce rapidly.
 
 We may not know exactly how the very first living organism came into existence, but we have an enormous amount of evidence showing how life changed and developed once it existed.
-[Source](https://humanorigins.si.edu/evidence)
+[Source](https://plato.stanford.edu/entries/religion-evolutionary/)
 
 So what started as simple microscopic life billions of years ago gradually developed into the enormous variety of life we see around us today, including ourselves.
 Humans are not the final stage of evolution, but one of many branches of life that developed throughout the Earth's history.
@@ -210,3 +211,83 @@ Humans are not the final stage of evolution, but one of many branches of life th
 <hr/>
 
 
+### **The origins of God and religion**
+
+Throughout human evolution, our brains developed the ability to recognise patterns, identify danger and understand the intentions of others.
+Imagine an early human walking through a forest and hearing something moving behind a bush.
+It could simply be the wind, or it could be a dangerous animal.
+Assuming that something was there when there was nothing would usually cost very little. But assuming there was nothing when a dangerous animal was there could cost that person their life.
+Some researchers suggest that this tendency to assume something is behind an event may have contributed to early beliefs in unseen beings, spirits and gods.
+
+Our ability to imagine what others are thinking also allows us to imagine beings that we cannot see, but believe have thoughts, intentions and feelings of their own.
+These are possible explanations for how religious thinking developed
+[Source](https://plato.stanford.edu/entries/religion-evolutionary/)
+
+#### The evolution of belonging
+
+Humans are social beings. Throughout most of our history, our survival depended heavily on other humans.
+Living together meant greater protection from predators, the ability to share food, raise children and help one another through difficult times.
+Being accepted by a group could make an enormous difference to a person's chances of survival.
+This helps explain why belonging feels good to us, and why rejection and loneliness can feel so painful.
+
+This can still be seen today, whether it is through family, friendship, religion, culture or even supporting the same football team.
+Religion can bring people together through shared beliefs, traditions, values and a common understanding of the world.
+For many people, it provides a sense of identity, purpose, comfort and belonging.
+[Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC5478470/)
+
+#### Why does believing feel good?
+
+When we experience love, happiness, comfort or a sense of connection, different parts of our brains become active.
+Interestingly, similar things can happen during religious experiences.
+In a scientific study involving 19 religious participants, researchers used brain scans to observe what happened when these individuals experienced strong spiritual feelings.
+They found activity in parts of the brain associated with pleasure, reward and emotional experiences.
+This helps explain why prayer, worship and religious experiences can feel so powerful and meaningful to some people.
+[Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC5478470/)
+
+#### What did early humans believe in?
+
+We cannot know exactly what the first humans believed in, because religious beliefs existed long before humans developed writing.
+However, researchers have studied different hunter-gatherer societies around the world to try to understand what some of our earliest beliefs may have looked like.
+One of the oldest possible forms of religious belief is something called animism.
+
+Animism is the belief that things in nature, such as animals, trees, rivers and mountains, can have a spirit or spiritual presence
+
+Other early forms of belief included:
+- Life after death.
+- Spirits of deceased family members.
+- The ability to communicate with a spiritual world.
+- Spiritual forces that influence nature and human life.
+
+A scientific study published in 2016 suggested that animism may have been among the earliest religious beliefs, although we cannot directly confirm what prehistoric humans believed
+[Source](https://link.springer.com/article/10.1007/s12110-016-9260-0)
+
+
+#### The oldest evidence of religious beliefs
+
+One of the earliest possible signs of spiritual beliefs can be found in the way humans buried their dead.
+At Qafzeh Cave, in modern-day Israel, scientists discovered human burials dating back roughly 92,000 years ago (90,000 BC).
+One individual was buried with a deer antler placed on their chest.
+
+This suggests that death may already have held some symbolic meaning for these people, possibly connected to beliefs about life after death.
+However, burial alone does not prove that these humans believed in gods or an afterlife.
+
+Another important discovery is Göbekli Tepe, located in modern-day Turkey.
+It was constructed between 9,600 and 8,200 BC (roughly 11,600 to 10,200 years ago).
+The site contains enormous stone pillars with carvings of animals and is believed to have been used for gatherings and rituals.
+This shows that humans were capable of coming together to build large structures, possibly for religious purposes, thousands of years before the religions that many people follow today
+[Source](https://whc.unesco.org/en/list/1572/)
+
+
+#### The first written records of gods
+
+Around 3,300 to 3,000 BC (roughly 5,300 to 5,000 years ago), some of the earliest written records containing the names of gods appeared in ancient Mesopotamia, an area that includes modern-day Iraq.
+
+The Sumerians believed in many different gods, each associated with different aspects of life and nature.
+They worshipped gods associated with the sky, water, fertility and the Earth. They also had stories explaining how the world and humanity came into existence
+The ancient Egyptians also believed in many gods and placed great importance on life after death.
+The ancient Greeks believed in gods such as Zeus, associated with the sky, Poseidon, associated with the sea, and Hades, associated with the world of the dead.
+
+Believing in multiple gods is called polytheism, while believing in one god is called monotheism.
+Throughout human history, different societies developed different gods, religious traditions and explanations for the world around them.
+Some beliefs disappeared, some changed over time, and others were passed down through generations and are still practised today.
+> To understand the religions we have today, we need to look at the beliefs that existed long before them, and how these beliefs developed alongside human civilisation.
