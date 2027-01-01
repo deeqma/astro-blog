@@ -79,4 +79,47 @@ We have a good understanding of how the universe developed from its early hot an
 But understanding how the universe developed is not the same as understanding how it came into existence in the first place.
 
 
-this is unedited raw thoughts
+#### How did stars and galaxies form?
+
+After the first atoms formed, the universe consisted mostly of hydrogen and helium, spread out across an enormous amount of space.
+But the matter was not spread out perfectly evenly. Some regions contained slightly more matter than others, and because matter has gravity, these regions slowly started pulling more matter towards themselves.
+Dark matter also played an important role in this process, providing additional gravity that helped ordinary matter come together.
+
+Over millions of years, enormous clouds of gas formed. As gravity pulled the gas together, the clouds became smaller, denser and hotter.
+Eventually, the temperature and pressure at the centre became so high that hydrogen nuclei started joining together to form helium, releasing enormous amounts of energy in the form of heat and light.
+This process is called nuclear fusion, and this is how a star is born.
+But something even more interesting happens inside stars. Through nuclear fusion, stars produce heavier elements, such as carbon and oxygen. Massive stars can eventually produce elements as heavy as iron.
+When some of these massive stars reach the end of their lives, they explode in what we call a supernova, spreading these elements back into space.
+
+Over time, this material becomes part of new stars, planets and eventually living organisms.
+In fact, much of the matter that makes up our own bodies was once formed inside stars. [Source](https://science.nasa.gov/universe/stars/)
+
+
+#### The formation of galaxies
+
+As more stars formed within large regions of gas and dark matter, gravity held them together, forming the first galaxies.
+Over billions of years, smaller galaxies collided and merged, forming larger galaxies containing billions, sometimes trillions, of stars.
+Gravity continued bringing galaxies together into groups and clusters, eventually forming an enormous web of matter across the universe, known as the cosmic web.
+So from tiny differences in the distribution of matter in the early universe, gravity slowly built some of the largest structures we see today.
+And from that tiny amount of matter left over after matter and antimatter destroyed each other, eventually came stars, planets and life itself. [Source](https://science.nasa.gov/svs/galaxy-formation/)
+
+#### How did planets form?
+
+When a star forms, not all the surrounding gas and dust becomes part of the star. Some of this material remains, forming a large spinning disk around it.
+Within this disk, tiny particles of dust collide and stick together, forming larger pieces of matter. Over time, dust becomes pebbles, pebbles become rocks, and as these objects grow, their gravity becomes stronger, allowing them to pull in even more matter.
+
+Over millions of years, some of these objects grow large enough to become planets.
+This is how our own solar system formed roughly 4.6 billion years ago, from material left behind by previous generations of stars.
+The Earth itself is made from the remains of stars that existed long before our Sun was born. [Source](https://astrobiology.nasa.gov/nai/articles/2016/3/7/lifes-building-blocks-form-in-replicated-deep-sea-vents/)
+
+
+#### How did life form?
+
+As the Earth formed and slowly cooled, conditions developed that allowed liquid water to exist.
+The Earth already contained the basic elements needed for life, such as carbon, hydrogen, oxygen and nitrogen.
+Under certain conditions, these elements can combine to form increasingly complex molecules.
+Scientists believe that through a series of chemical reactions, some of these molecules eventually developed the ability to store information and make copies of themselves.
+How exactly non living matter developed into the first living cells is still unknown. This process is called abiogenesis.
+We have evidence that life existed on Earth at least 3.5 billion years ago. From simple single-celled organisms, life evolved over billions of years, eventually giving rise to plants, animals and ourselves.
+[Source](https://astrobiology.nasa.gov/nai/articles/2016/3/7/lifes-building-blocks-form-in-replicated-deep-sea-vents/)
+
