@@ -6,7 +6,7 @@ date: "2027-01-01"
 category: "Religion"
 ---
 
-#### Universe
+### **Universe**
 
 Lets go way back in time when the universe was incredibly hot and dense, filled with energy in the form of photons and matter in the form of particles. In fact, there were both matter and antimatter particles.
 
@@ -112,6 +112,7 @@ Over millions of years, some of these objects grow large enough to become planet
 This is how our own solar system formed roughly 4.6 billion years ago, from material left behind by previous generations of stars.
 The Earth itself is made from the remains of stars that existed long before our Sun was born. [Source](https://astrobiology.nasa.gov/nai/articles/2016/3/7/lifes-building-blocks-form-in-replicated-deep-sea-vents/)
 
+<hr>
 
 #### How did life form?
 
@@ -122,4 +123,90 @@ Scientists believe that through a series of chemical reactions, some of these mo
 How exactly non living matter developed into the first living cells is still unknown. This process is called abiogenesis.
 We have evidence that life existed on Earth at least 3.5 billion years ago. From simple single-celled organisms, life evolved over billions of years, eventually giving rise to plants, animals and ourselves.
 [Source](https://astrobiology.nasa.gov/nai/articles/2016/3/7/lifes-building-blocks-form-in-replicated-deep-sea-vents/)
+
+#### How life is connected to stars and the universe
+
+If we look at what the human body is made of, we find the very same elements that were formed throughout the history of the universe.
+The hydrogen in our bodies originated in the early universe. The carbon in our cells, the oxygen we breathe and much of the iron in our blood originated from stars and their deaths. NASA Science
+If we go far enough back in time, the matter that makes up our bodies was once scattered throughout space.
+It became part of stars, was released back into space, became part of planets, and eventually became part of living organisms.
+
+Life is not something separate from the universe, but something that developed within it, from the very same matter and under the very same laws of physics.
+We are not just living in the universe, we are made from the same matter that has been part of its history for billions of years.
+[Source](https://science.nasa.gov/image-article/apod-2023-january-8-where-your-elements-came-from/)
+
+
+#### From a single-celled organism to a human being
+
+To understand how life developed into what we see today, we first need to understand something called evolution.
+A cell is the smallest basic unit of life. Some living organisms consist of just one cell, while the human body consists of trillions of cells.
+The first forms of life were microscopic, single-celled organisms, capable of using energy from their surroundings and reproducing themselves.
+But when a living organism reproduces, the information it passes on to its offspring is not always an exact copy.
+
+This information is carried in something called DNA. Think of DNA as a set of instructions that helps determine how a living organism develops and functions.
+Small changes can occur in these instructions. These changes are called mutations. Some are harmful, some make little or no difference, and others can give an organism an advantage.
+
+#### How does evolution work?
+
+Lets imagine a group of organisms living in an environment that is slowly becoming colder.
+Some of these organisms, due to small differences in their DNA, are naturally better at surviving cold temperatures than others.
+Those that survive and reproduce pass their DNA on to the next generation. Over many generations, the ability to survive colder temperatures becomes more common within that population.
+
+This is called natural selection which i am big fan and love
+
+The organisms are not consciously changing themselves to survive. Rather, those born with characteristics that help them survive and reproduce are more likely to pass those characteristics on.
+Now imagine this process happening over millions, even billions, of years, with countless small changes building upon each other
+
+Eventually, populations can become so different from one another that they develop into entirely different species.
+[Source](https://humanorigins.si.edu/sites/default/files/2023-10/231017_HallofHumanOrigins_EducatorGuide_updated2023.pdf#page=14)
+
+#### From simple life to complex life
+
+For billions of years, life on Earth consisted mainly of microscopic organisms.
+Over time, some organisms developed the ability to use sunlight as a source of energy, releasing oxygen in the process. This slowly changed the Earth's atmosphere and helped create conditions that could support more complex life.
+Some cells also began living together, benefiting from one another. Over generations, different cells developed different functions.
+Instead of one cell having to do everything on its own, groups of cells could work together.
+
+Eventually, this led to organisms made up of many cells, with different cells performing different tasks.
+This is the same basic principle we see in our own bodies today, where we have muscle cells, nerve cells, blood cells and many others, all working together to keep us alive.
+[Source](https://naturalhistory.si.edu/education/teaching-resources/life-science/early-life-earth-animal-origins)
+
+#### From the ocean to land
+
+The first animals developed in the oceans. Over hundreds of millions of years, different branches of life developed eyes, mouths, nervous systems, skeletons and other features.
+Some fish-like animals gradually developed characteristics that allowed their descendants to move onto land.
+Over time, different branches of these land animals gave rise to reptiles, dinosaurs, mammals and many other forms of life.
+
+Mammals existed alongside dinosaurs, but after most dinosaurs became extinct around 66 million years ago, mammals began spreading into many of the environments they left behind.
+Among the different groups of mammals were primates, the group of animals that includes monkeys, apes and humans.
+[Source](https://ocean.si.edu/through-time/ocean-through-time)
+
+#### The evolution of humans
+
+Humans and chimpanzees share a common ancestor that lived roughly 6 to 8 million years ago.
+This does not mean that humans came from the chimpanzees we see today. Rather, both humans and chimpanzees developed from an earlier species, following different paths of evolution.
+Think of it like a family tree. You and your cousin share grandparents, but neither of you came from the other.
+
+Over millions of years, our ancestors developed the ability to walk upright, use tools and eventually developed larger brains and more complex ways of communicating.
+Around 300,000 years ago, our own species, Homo sapiens, emerged in Africa.
+There were also other human species living on Earth, such as the Neanderthals, but Homo sapiens is the only human species that remains today.
+[Source](https://humanorigins.si.edu/education/introduction-human-evolution)
+
+#### How do we know all of this?
+
+We know this through several forms of scientific evidence.
+Scientists have discovered thousands of fossils belonging to early humans, showing gradual changes in their skulls, teeth, brains and skeletons over millions of years.
+We can also compare the DNA of different living organisms and determine how closely related they are.
+In fact, humans share genetic information with all known forms of cellular life, from other animals to plants and even bacteria.
+
+Evolution is also something we can observe happening today, particularly in organisms that reproduce rapidly.
+
+We may not know exactly how the very first living organism came into existence, but we have an enormous amount of evidence showing how life changed and developed once it existed.
+[Source](https://humanorigins.si.edu/evidence)
+
+So what started as simple microscopic life billions of years ago gradually developed into the enormous variety of life we see around us today, including ourselves.
+Humans are not the final stage of evolution, but one of many branches of life that developed throughout the Earth's history.
+
+<hr/>
+
 
