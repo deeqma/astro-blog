@@ -9,6 +9,14 @@ category: "Religion"
 #### Universe
 
 Lets go way back in time when the universe was incredibly hot and dense, filled with energy in the form of photons and matter in the form of particles. In fact, there were both matter and antimatter particles.
+
+Before we go further, lets understand what these particles actually are. Matter is what makes up everything around us. Atoms are made of protons, neutrons and electrons, which together form ordinary matter.
+Antimatter is like a counterpart to matter. An electron has an antiparticle called a positron, and a proton has an antiparticle called an antiproton. They have the same mass but opposite electrical charges.
+Photons, on the other hand, are particles of light that carry energy but have no mass at rest.
+
+When a matter particle meets its corresponding antimatter particle, they can destroy each other, converting their mass into other forms of energy, often photons.
+This process can also happen in reverse,
+
 When photons interact with sufficient energy, they can produce pairs of particles according to Einstein's equation,
 
 ```E = mc²```
@@ -16,7 +24,7 @@ When photons interact with sufficient energy, they can produce pairs of particle
 E for energy, m for mass and c for the speed of light.
 
 How this works is, if you start with energy, you can create matter and antimatter, and if you combine the two again, they turn back into energy. This is how the early universe maintained a balance between matter, antimatter and radiation. The process went back and forth continuously. 
-But for some mysterious reason, for roughly every 1,000,000,000 matter and antimatter particle pairs, one extra matter particle was produced. As the universe expanded and cooled, the matter and antimatter that could find each other did, turning back into photons and leaving behind that one extra matter particle. That tiny amount of leftover matter is what eventually formed everything around us, the stars, planets, galaxies and even ourselves.
+But for some mysterious reason, for roughly every 1,000,000,000 matter and antimatter particle pairs, one extra matter particle was produced. As the universe expanded and cooled, the matter and antimatter that could find each other did, turning back into photons and leaving behind that one extra matter particle. That tiny amount of leftover matter is what eventually formed everything around us, the stars, planets, galaxies and even Life itself.
 
 Why this imbalance happened is still one of the biggest unanswered questions in physics. [Source](https://home.cern/science/physics/antimatter/?trk=article-ssr-frontend-pulse_little-text-block)
 
